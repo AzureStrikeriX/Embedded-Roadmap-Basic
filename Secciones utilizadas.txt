@@ -1,0 +1,18 @@
+Secciones utilizadas
+
+STM32 Nucleo Board Manual
+Pagina 24 - Capitulo 7 - Hardware Layout and Configuration
+
+Manual de Usuario del Microcontrolador
+Pagina 121 - Capitulo 6.4 - RCC Registers: AHB Peripheral Clock Enable Register
+Pagina 158 - Capitulo 8.4 - GPIO Registers: Mode Register MODER
+Pagina 160 - Capitulo 8.4 - GPIO Registers: Input Data Register IDR
+
+
+
+
+
+*El Boton de Usuario se localiza en el Puerto C PIN 13
+*Hay que Habilitar el Puerto C con el periferico RCC y Registro AHBENR subiendo un          1 en el BIT 19
+*Hay que subir dos 0 en los BITS 26 y 27 para declarar el PIN 13 como entrada
+*Hay que leer el BIT 13 si contiene un 1
